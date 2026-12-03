@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#130e27" />
+    <meta name="description" content="A little birthday surprise for Disha." />
+    <title>Happy Birthday, Disha!</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body data-state="closed">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page-shell">
+      <header class="site-header" aria-label="Page header">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span class="brand-label">A birthday surprise</span>
+      </header>
+
+      <button class="music-toggle" id="music-toggle" type="button" aria-label="Play background music" aria-describedby="music-attribution" aria-pressed="false" aria-controls="birthday-audio" title="Music by Serge Quadrado · CC BY-NC 4.0">
+        <span class="music-note" aria-hidden="true">♫</span>
+        <span class="music-label visually-hidden" id="music-label">Play music</span>
+      </button>
+      <audio id="birthday-audio" preload="auto" loop src="./assets/audio/happy-birthday-to-you-classical-serge-quadrado.mp3"></audio>
+      <span class="visually-hidden" id="music-attribution">Happy Birthday to You Classical by Serge Quadrado, licensed under CC BY-NC 4.0. Source: Free Music Archive.</span>
+      <span class="visually-hidden" id="music-status" aria-live="polite"></span>
+
+      <main id="main">
+        <section class="hero" aria-labelledby="intro-title">
+          <div class="hero-halo" aria-hidden="true"></div>
+          <div class="ambient-stars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+
+          <div class="intro-copy" id="intro-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Just for you <span class="eyebrow-line"></span></p>
+            <h1 id="intro-title">Today holds<br /><em>a little magic.</em></h1>
+            <p class="intro-subtitle">And this one has something waiting inside.</p>
+          </div>
+
+          <div class="gift-stage" id="gift-stage" aria-label="A wrapped birthday gift">
+            <div class="gift-glow" aria-hidden="true"></div>
+            <div class="light-rays" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="gift-shadow" aria-hidden="true"></div>
+
+            <div class="gift" aria-hidden="true">
+              <div class="gift-lid">
+                <div class="lid-ribbon"></div>
+                <div class="bow bow-left"></div>
+                <div class="bow bow-right"></div>
+                <div class="bow-knot"></div>
+              </div>
+              <div class="gift-body">
+                <div class="gift-body-shine"></div>
+                <div class="gift-ribbon-vertical"></div>
+                <div class="gift-ribbon-horizontal"></div>
+              </div>
+            </div>
+
+            <div class="surprise-card" id="surprise-card" aria-hidden="true" tabindex="-1">
+              <div class="card-corner card-corner-tl" aria-hidden="true">✧</div>
+              <div class="card-corner card-corner-br" aria-hidden="true">✧</div>
+              <p class="card-kicker">A little surprise for Sunder</p>
+              <span class="card-rule" aria-hidden="true"></span>
+              <h2 class="card-heading">Happy Birthday, <br /><span>Disha!</span></h2>
+              <p class="card-wish">May this year bring you beautiful surprises, bright moments, and countless reasons to smile.</p>
+              <span class="card-flourish" aria-hidden="true">✦ &nbsp; ✧ &nbsp; ✦</span>
+              <div class="card-reading-prompt" id="card-reading-prompt" aria-hidden="true">
+                <div class="card-reading-label"><span>Next in <strong id="card-seconds">10</strong>s</span><span>Swipe or tap right <b aria-hidden="true">›</b></span></div>
+                <span class="card-reading-track"><i></i></span>
+              </div>
+            </div>
+
+            <div class="confetti" aria-hidden="true"></div>
+          </div>
+          <span class="card-edge-cue" aria-hidden="true">›</span>
+          <span class="visually-hidden" id="card-status" aria-live="polite"></span>
+
+          <div class="hero-action">
+            <button class="primary-button" id="open-button" type="button" aria-controls="surprise-card memories" aria-expanded="false">
+              <span class="button-spark" aria-hidden="true">✦</span>
+              <span>Open your surprise</span>
+            </button>
+          </div>
+          <p class="hero-footnote" id="hero-footnote">Made for a moment worth celebrating</p>
+        </section>
+
+        <section class="photo-story" id="memories" aria-labelledby="story-title" hidden>
+          <div class="story-stage" id="story-stage" role="region" aria-roledescription="carousel" aria-label="Birthday photographs" tabindex="0">
+            <div class="story-slides" id="story-slides" aria-hidden="true"></div>
+            <div class="story-vignette" aria-hidden="true"></div>
+            <div class="story-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+            <div class="story-topbar">
+              <span class="story-signature"><span aria-hidden="true">✦</span><span id="story-signature-label">For Disha</span></span>
+              <span class="story-count" id="story-count">01 / 08</span>
+            </div>
+
+            <div class="story-copy" id="story-copy">
+              <p class="story-eyebrow" id="story-eyebrow">A day in full bloom</p>
+              <h2 id="story-title"><span id="story-title-main">Happy Birthday,</span> <em id="story-title-accent">Disha!</em></h2>
+              <p id="story-message">Wishing you bright moments and countless reasons to smile.</p>
+            </div>
+
+            <div class="story-bottom">
+              <div class="story-progress" id="story-progress" aria-hidden="true"></div>
+              <div class="story-controls">
+                <span class="story-control-label" id="story-control-label">Swipe left or tap the right edge to continue</span>
+                <span class="story-pause-hint" id="story-pause-hint">Tap center to pause</span>
+              </div>
+            </div>
+            <div class="story-edge-cue" aria-hidden="true"><span class="edge-chevron">›</span><span class="edge-label">NEXT</span></div>
+
+            <div class="finale-content" id="finale-content" aria-hidden="true" inert>
+              <div class="finale-ring finale-ring-one" aria-hidden="true"></div>
+              <div class="finale-ring finale-ring-two" aria-hidden="true"></div>
+              <span class="finale-star" aria-hidden="true">✧</span>
+              <p class="finale-eyebrow">For today and the year ahead</p>
+              <h2 id="finale-title">Today is yours.<br />Let it <em>shine.</em></h2>
+              <p class="finale-message">May this birthday bring laughter, little surprises, and moments you’ll want to keep. Here’s to a beautiful year ahead.</p>
+              <button class="replay-button" id="replay-button" type="button">Replay the surprise</button>
+              <p class="finale-credit">Made by Dipak</p>
+            </div>
+            <span class="visually-hidden" id="story-status" aria-live="polite"></span>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

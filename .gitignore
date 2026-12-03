@@ -1,0 +1,16 @@
+previews/
+# Keep the six inherited source photos out of Disha's new repository.
+/img/img1.jpg
+/img/img2.jpg
+/img/img3.jpg
+/img/img4.jpg
+/img/img5.jpg
+/img/img6.jpg
+/dist/assets/photos/img1.jpg
+/dist/assets/photos/img2.jpg
+/dist/assets/photos/img3.jpg
+/dist/assets/photos/img4.jpg
+/dist/assets/photos/img5.jpg
+/dist/assets/photos/img6.jpg
+/dist/__qa-preview.html
+/dist/__qa-stage.html

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: disha-birthday
+    runtime: static
+    buildCommand: test -f dist/index.html && test -f dist/app.js && test -f dist/styles.css && test -f dist/assets/audio/happy-birthday-to-you-classical-serge-quadrado.mp3 && test -f dist/assets/photos/disha1.jpg && test -f dist/assets/photos/disha2.jpg && test -f dist/assets/photos/disha3.jpg && test -f dist/assets/photos/disha4.jpg && test -f dist/assets/photos/disha5.jpg && test -f dist/assets/photos/disha6.jpg && test -f dist/assets/photos/disha7.jpg && test -f dist/assets/photos/disha8.jpg
+    staticPublishPath: ./dist
