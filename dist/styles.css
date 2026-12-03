@@ -439,7 +439,7 @@ body[data-state='revealed'] .music-toggle { top: clamp(66px, 8vw, 93px); }
   .card-edge-cue, .surprise-card.is-reading .card-reading-track i { animation: none !important; }
 }
 
-/* Keep the birthday photos crisp; gradients handle text contrast. */
+/* Keep the birthday photos crisp and full-bleed; gradients handle text contrast. */
 .story-slide.is-portrait::before,
 .story-slide.is-landscape::before {
   content: '';
@@ -529,23 +529,5 @@ body[data-state='revealed'] .music-toggle { top: clamp(66px, 8vw, 93px); }
   .story-slide.is-active.is-landscape .story-photo {
     animation: none !important;
     transform: none !important;
-  }
-}
-
-/* At desktop sizes, avoid enlarging the supplied photos past their source resolution. */
-@media (min-width: 1100px) {
-  .story-copy { width: min(35vw, 560px); }
-  .story-stage.has-landscape .story-copy { width: min(35vw, 560px); }
-  .story-slide.is-portrait::before,
-  .story-slide.is-landscape::before { display: none; }
-  .story-slide.is-portrait .story-photo,
-  .story-slide.is-landscape .story-photo {
-    inset: 0 0 0 auto;
-    width: min(56vw, 1076px);
-    height: 100%;
-    object-fit: contain;
-    object-position: right center;
-    transform: none;
-    animation: none;
   }
 }

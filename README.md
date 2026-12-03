@@ -18,7 +18,7 @@ To rebuild the optimized photo copies after changing any original:
 
     powershell -ExecutionPolicy Bypass -File .\scripts\prepare-photos.ps1
 
-The photo focal points, descriptions, and short birthday wishes are in the photos array near the top of dist/app.js. On large screens, photos sit on the right at or below their source size to stay sharp; on phones, portraits fill the screen and the group photo stays fully visible. Slides advance every 4.4 seconds.
+The photo focal points, descriptions, and short birthday wishes are in the photos array near the top of dist/app.js. All eight photos are used as full-screen backgrounds; the group image is contained on narrow screens so all four people stay visible. Slides advance every 4.4 seconds.
 
 ## Edit the wording
 
