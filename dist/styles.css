@@ -222,7 +222,7 @@ body[data-state='opening'] .confetti i, body[data-state='revealed'] .confetti i 
 .story-slide.is-active .story-photo { animation: story-drift 7s ease-out both; }
 @keyframes story-drift { from { transform: scale(1.035); } to { transform: scale(1.095); } }
 .story-slide.is-detail { background: #242039; }
-.story-slide.is-detail::before { content: ''; position: absolute; inset: -45px; background-image: var(--detail-image); background-size: cover; background-position: center; filter: blur(28px) brightness(.55) saturate(.8); transform: scale(1.1); }
+.story-slide.is-detail::before { content: ''; position: absolute; inset: -45px; background-image: var(--detail-image); background-size: cover; background-position: center; filter: none; transform: none; }
 .story-slide.is-detail .story-photo { inset: 22% auto auto 70%; width: min(52vw, 740px); height: auto; aspect-ratio: 1068 / 741; object-fit: cover; object-position: center; transform: translateX(-50%); border: 1px solid rgba(255,233,207,.65); border-radius: 6px; box-shadow: 0 25px 80px rgba(9,6,20,.44); }
 .story-slide.is-detail.is-active .story-photo { animation: detail-drift 7s ease-out both; }
 @keyframes detail-drift { from { transform: translateX(-50%) scale(1); } to { transform: translateX(-50%) scale(1.045); } }
@@ -439,7 +439,7 @@ body[data-state='revealed'] .music-toggle { top: clamp(66px, 8vw, 93px); }
   .card-edge-cue, .surprise-card.is-reading .card-reading-track i { animation: none !important; }
 }
 
-/* Full-bleed birthday photographs, with the copy sitting over a soft gradient. */
+/* Keep the birthday photos crisp and full-bleed; gradients handle text contrast. */
 .story-slide.is-portrait::before,
 .story-slide.is-landscape::before {
   content: '';
@@ -448,8 +448,8 @@ body[data-state='revealed'] .music-toggle { top: clamp(66px, 8vw, 93px); }
   background-image: var(--slide-image);
   background-position: center;
   background-size: cover;
-  filter: blur(30px) brightness(.34) saturate(.82);
-  transform: scale(1.1);
+  filter: none;
+  transform: none;
 }
 .story-slide.is-portrait .story-photo,
 .story-slide.is-landscape .story-photo {
@@ -458,7 +458,8 @@ body[data-state='revealed'] .music-toggle { top: clamp(66px, 8vw, 93px); }
   height: 100%;
   object-fit: cover;
   object-position: var(--desktop-position, 50% 50%);
-  transform: scale(1.025);
+  filter: none;
+  transform: scale(1);
   border: 0;
   border-radius: 0;
   background: transparent;
@@ -469,8 +470,8 @@ body[data-state='revealed'] .music-toggle { top: clamp(66px, 8vw, 93px); }
   animation: full-photo-drift 7s ease-out both;
 }
 @keyframes full-photo-drift {
-  from { transform: scale(1.025); }
-  to { transform: scale(1.085); }
+  from { transform: scale(1); }
+  to { transform: scale(1.015); }
 }
 .story-stage.has-landscape .story-vignette {
   background: linear-gradient(0deg, rgba(11,8,25,.94) 0%, rgba(11,8,25,.55) 20%, rgba(11,8,25,.12) 48%, rgba(11,8,25,.12) 100%);
@@ -495,9 +496,18 @@ body[data-state='revealed'] .music-toggle { top: clamp(66px, 8vw, 93px); }
   .story-slide.is-portrait .story-photo {
     object-position: var(--mobile-position, 50% 50%);
   }
+  /* Keep the wide friends photo crisp and fully visible on a phone. */
+  .story-slide.is-landscape::before {
+    opacity: .24;
+  }
   .story-slide.is-landscape .story-photo {
+    inset: 14% 0 auto;
+    width: 100%;
+    height: auto;
+    max-height: 44svh;
     object-fit: contain;
     object-position: center;
+    transform: none;
   }
   .story-stage.has-landscape .story-copy {
     right: 22px;
